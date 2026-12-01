@@ -3,13 +3,13 @@
     "id": 1,
     "name": "Peace Lily",
     "description": "A leafy indoor plant that prefers indirect light.",
-    "imageUrl": null
+    "imageUrl": "https://raw.githubusercontent.com/Azure853/garden-buddy-api/refs/heads/main/peace-lily.jpg"
   },
   {
     "id": 2,
     "name": "Snake Plant",
     "description": "A hardy plant that tolerates lower light.",
-    "imageUrl": null
+    "imageUrl": "https://raw.githubusercontent.com/Azure853/garden-buddy-api/refs/heads/main/snake-plant.jpg"
   },
   {
     "id": 3,
